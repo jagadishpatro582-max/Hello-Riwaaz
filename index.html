@@ -87,11 +87,6 @@
 		.site-header { position: sticky; z-index: 20; top: 0; right: 0; left: 0; color: var(--cream); border-bottom: 1px solid rgba(233,188,89,.3); background: rgba(53,20,7,.98); box-shadow: 0 8px 24px rgba(20,7,2,.16); backdrop-filter: blur(12px); }
 		.nav-shell { display: flex; min-height: 88px; align-items: center; justify-content: space-between; gap: 26px; }
 		.nav-shell > .site-logo { display: block; width: 70px; height: 70px; flex: 0 0 70px; align-self: flex-start; margin-top: 8px; object-fit: contain; }
-		.brand { display: inline-flex; flex-direction: column; line-height: 1; }
-		.brand-logo { display: block; width: 144px; height: auto; overflow: visible; }
-		.brand-logo .logo-gold { fill: var(--gold-light); }
-		.brand-logo .logo-stroke { fill: none; stroke: var(--gold-light); stroke-linecap: round; stroke-linejoin: round; }
-		.brand-caption { margin-top: 7px; color: rgba(248,233,199,.76); font-size: 7px; font-weight: 600; letter-spacing: .25em; text-align: center; text-transform: uppercase; }
 		.nav-links { display: flex; align-items: center; gap: clamp(18px, 2.4vw, 34px); margin: 0; padding: 0; list-style: none; }
 		.nav-links a:not(.btn) { color: rgba(248,233,199,.84); font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; transition: color .2s ease; }
 		.nav-links a:not(.btn):hover { color: var(--gold-light); }
@@ -242,8 +237,8 @@
 
 		/* Footer */
 		.site-footer { color: rgba(248,233,199,.75); background: #210c03; }
-		.footer-main { display: grid; grid-template-columns: 1.2fr .8fr .8fr; gap: 60px; padding: 72px 0 56px; }
-		.footer-brand p { max-width: 300px; margin: 20px 0 0; color: rgba(248,233,199,.55); font-size: 12px; }
+		.footer-main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr) minmax(0, .8fr); gap: 60px; padding: 72px 0 56px; }
+		.footer-brand p { max-width: 300px; margin: 0; color: rgba(248,233,199,.55); font-size: 12px; }
 		.footer-col h2 { margin: 2px 0 18px; color: var(--gold-light); font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
 		.footer-col a, .footer-col p { display: block; margin: 9px 0; color: rgba(248,233,199,.65); font-size: 11px; }
 		.footer-col a:hover { color: var(--gold-light); }
@@ -333,9 +328,12 @@
 			.form-bottom { display: block; }
 			.form-bottom .btn { width: 100%; }
 			.form-status { margin-top: 10px; }
-			.footer-main { grid-template-columns: 1fr 1fr; gap: 34px 22px; padding: 55px 0 38px; }
+			.footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 22px; padding: 55px 0 38px; }
 			.footer-brand { grid-column: 1/-1; }
 			.footer-bottom { flex-direction: column; gap: 8px; }
+		}
+		@media (min-width: 1600px) {
+			:root { --wrap: clamp(1240px, 80vw, 1740px); }
 		}
 	</style>
 </head>
@@ -553,16 +551,6 @@
 	<footer class="site-footer">
 		<div class="wrap footer-main">
 			<div class="footer-brand">
-				<a class="brand" href="#home" aria-label="RIWAAZ home">
-					<svg class="brand-logo" viewBox="0 0 220 92" role="img" aria-label="RIWAAZ — Where Tradition Meets Taste">
-						<path class="logo-stroke" stroke-width="3" d="M24 70V45c0-17 13-27 28-27 8-11 20-16 37-16s29 5 37 16c15 0 28 10 28 27v25"/>
-						<path class="logo-stroke" stroke-width="1.5" d="M33 70V46c0-12 9-20 21-20 9-12 20-17 35-17s26 5 35 17c12 0 21 8 21 20v24" opacity=".65"/>
-						<path class="logo-gold" d="M84 35a10 10 0 0 1 10-10 10 10 0 0 1 10 10l-2 2H86zM77 38h34c-2 9-8 14-17 14s-15-5-17-14zm-5 16h44l-5 4H77z"/>
-						<path class="logo-stroke" stroke-width="1.2" d="M93 22c-4-5 5-7 1-13m8 13c-4-5 5-7 1-13"/>
-						<text x="110" y="78" text-anchor="middle" class="logo-gold" font-family="Georgia,serif" font-size="29" font-weight="bold" letter-spacing="3">RIWAAZ</text>
-						<text x="110" y="89" text-anchor="middle" class="logo-gold" font-family="Arial,sans-serif" font-size="5.2" font-weight="bold" letter-spacing="1.6">WHERE TRADITION MEETS TASTE</text>
-					</svg>
-				</a>
 				<p>A warm Indian dining experience in Patia, Bhubaneswar. Rooted in tradition, made for gathering.</p>
 				<div class="social-row">
 					<a class="social-link" href="https://www.instagram.com/hello_riwaaz/" target="_blank" rel="noopener noreferrer" aria-label="RIWAAZ on Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg></a>
