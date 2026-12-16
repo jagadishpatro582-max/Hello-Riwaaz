@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#351407">
+	<title>RIWAAZ | Authentic Indian Cuisine in Patia, Bhubaneswar</title>
+	<meta name="description" content="Discover RIWAAZ, an elegant Indian dining destination in Patia, Bhubaneswar, Odisha. Explore our dining experience and enquire about a table.">
+	<meta name="keywords" content="RIWAAZ, Indian restaurant Patia, restaurant in Patia Bhubaneswar, authentic Indian cuisine Bhubaneswar, Odisha dining">
+	<meta property="og:type" content="restaurant">
+	<meta property="og:title" content="RIWAAZ | Authentic Indian Cuisine">
+	<meta property="og:description" content="A thoughtful Indian dining experience in Patia, Bhubaneswar, Odisha.">
+	<meta property="og:locale" content="en_IN">
+	<meta name="twitter:card" content="summary_large_image">
+    <link rel="shortcut icon" href="D:\riwaaz\filnal website\12 copy.png" type="image/x-icon">
+	<link rel="preconnect" href="https://images.unsplash.com">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Restaurant",
+		"name": "RIWAAZ – Authentic Indian Cuisine",
+		"servesCuisine": "Indian",
+		"description": "An Indian dining destination in Patia, Bhubaneswar, Odisha.",
+		"address": {
+			"@type": "PostalAddress",
+			"streetAddress": "Galaxiya Garden, Infocity, Patia",
+			"addressLocality": "Bhubaneswar",
+			"addressRegion": "Odisha",
+			"addressCountry": "IN"
+		},
+		"telephone": "+91-9777976493",
+		"areaServed": "Patia, Bhubaneswar, Odisha"
+	}
+	</script>
+	<style>
+		:root {
+			--espresso: #351407;
+			--brown: #481b08;
+			--brown-soft: #60270f;
+			--gold: #d6a33f;
+			--gold-light: #e9bc59;
+			--cream: #f8e9c7;
+			--paper: #fffaf0;
+			--ink: #27140c;
+			--muted: #876e5c;
+			--line: rgba(72, 27, 8, .15);
+			--serif: "Playfair Display", "Times New Roman", serif;
+			--sans: "DM Sans", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+			--wrap: 1240px;
+			--nav-height: 88px;
+		}
+		*, *::before, *::after { box-sizing: border-box; }
+		html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height) + 12px); }
+		body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+		body.menu-open { overflow: hidden; }
+		img { display: block; width: 100%; }
+		a { color: inherit; text-decoration: none; }
+		button, input, select, textarea { font: inherit; }
+		button, a { -webkit-tap-highlight-color: transparent; }
+		.wrap { width: min(var(--wrap), calc(100% - 48px)); margin-inline: auto; }
+		.eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: .24em; line-height: 1.3; text-transform: uppercase; }
+		.eyebrow::before { width: 26px; height: 1px; background: currentColor; content: ""; }
+		.section-heading { max-width: 700px; margin: 0; color: var(--espresso); font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 4.65rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.08; }
+		.section-heading em { color: #a76e21; font-weight: 400; }
+		.section-intro { max-width: 520px; color: var(--muted); font-size: 14px; }
+		.btn { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 12px; padding: 0 23px; border: 1px solid transparent; cursor: pointer; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease; }
+		.btn:hover { transform: translateY(-2px); }
+		.btn-gold { color: var(--espresso); background: var(--gold-light); }
+		.btn-gold:hover { background: #f1ca73; }
+		.btn-outline { color: var(--cream); border-color: rgba(248,233,199,.44); background: transparent; }
+		.btn-outline:hover { color: var(--espresso); border-color: var(--cream); background: var(--cream); }
+		.btn-dark { color: var(--cream); background: var(--espresso); }
+		.btn-dark:hover { background: var(--brown-soft); }
+		.text-link { display: inline-flex; align-items: center; gap: 10px; color: var(--gold-light); font-size: 10px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+		.text-link svg { transition: transform .2s ease; }
+		.text-link:hover svg { transform: translateX(4px); }
+		.ornament { position: absolute; width: 94px; height: 94px; border: 1px solid currentColor; border-radius: 50%; opacity: .25; pointer-events: none; }
+		.ornament::before, .ornament::after { position: absolute; inset: 9px; border: 1px solid currentColor; border-radius: 50%; content: ""; }
+		.ornament::after { inset: 19px; }
+		.ornament span { position: absolute; top: 50%; left: -7px; width: calc(100% + 14px); height: 1px; background: currentColor; transform: rotate(45deg); }
+		.ornament span::after { position: absolute; inset: 0; background: currentColor; content: ""; transform: rotate(90deg); }
+
+		/* Header and hero */
+		.site-header { position: sticky; z-index: 20; top: 0; right: 0; left: 0; color: var(--cream); border-bottom: 1px solid rgba(233,188,89,.3); background: rgba(53,20,7,.98); box-shadow: 0 8px 24px rgba(20,7,2,.16); backdrop-filter: blur(12px); }
+		.nav-shell { display: flex; min-height: 88px; align-items: center; justify-content: space-between; gap: 26px; }
+		.nav-shell > .site-logo { display: block; width: 70px; height: 70px; flex: 0 0 70px; align-self: flex-start; margin-top: 8px; object-fit: contain; }
+		.brand { display: inline-flex; flex-direction: column; line-height: 1; }
+		.brand-logo { display: block; width: 144px; height: auto; overflow: visible; }
+		.brand-logo .logo-gold { fill: var(--gold-light); }
+		.brand-logo .logo-stroke { fill: none; stroke: var(--gold-light); stroke-linecap: round; stroke-linejoin: round; }
+		.brand-caption { margin-top: 7px; color: rgba(248,233,199,.76); font-size: 7px; font-weight: 600; letter-spacing: .25em; text-align: center; text-transform: uppercase; }
+		.nav-links { display: flex; align-items: center; gap: clamp(18px, 2.4vw, 34px); margin: 0; padding: 0; list-style: none; }
+		.nav-links a:not(.btn) { color: rgba(248,233,199,.84); font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; transition: color .2s ease; }
+		.nav-links a:not(.btn):hover { color: var(--gold-light); }
+		.nav-reserve { min-height: 42px; padding-inline: 17px; font-size: 9px; }
+		.menu-toggle { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; color: var(--cream); border: 1px solid rgba(248,233,199,.3); background: transparent; }
+		.hero { position: relative; display: flex; min-height: min(840px, calc(100svh - 88px)); align-items: center; overflow: hidden; color: var(--cream); background: var(--espresso); }
+		.hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 54%; opacity: .49; }
+		.hero::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(28,10,3,.94) 0%, rgba(35,12,4,.72) 44%, rgba(35,12,4,.17) 100%), linear-gradient(0deg, rgba(30,10,3,.65), transparent 40%); content: ""; }
+		.hero-content { position: relative; z-index: 1; padding-top: 40px; }
+		.hero .eyebrow { color: var(--gold-light); }
+		.hero h1 { max-width: 790px; margin: 24px 0 20px; font-family: var(--serif); font-size: clamp(3.55rem, 8.6vw, 7.8rem); font-weight: 500; letter-spacing: -.055em; line-height: .99; }
+		.hero h1 em { color: var(--gold-light); font-weight: 400; }
+		.hero-copy { max-width: 460px; margin: 0; color: rgba(248,233,199,.82); font-size: 15px; }
+		.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 33px; }
+		.hero-note { display: flex; align-items: center; gap: 12px; margin-top: 62px; color: rgba(248,233,199,.66); font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+		.hero-note::before { width: 35px; height: 1px; background: var(--gold); content: ""; }
+		.hero-mark { position: absolute; right: 8%; bottom: 11%; z-index: 1; width: 156px; height: 156px; display: grid; place-items: center; color: var(--gold-light); border: 1px solid rgba(233,188,89,.54); border-radius: 50%; text-align: center; transform: rotate(-12deg); }
+		.hero-mark::before { position: absolute; inset: 8px; border: 1px solid rgba(233,188,89,.36); border-radius: 50%; content: ""; }
+		.hero-mark span { max-width: 100px; font-family: var(--serif); font-size: 16px; line-height: 1.25; }
+		.hero-mark small { display: block; margin-top: 7px; font-family: var(--sans); font-size: 7px; letter-spacing: .16em; text-transform: uppercase; }
+
+		/* Story */
+		.story { position: relative; padding: 126px 0 130px; overflow: hidden; }
+		.story-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(54px, 9vw, 130px); }
+		.story-visual { position: relative; min-height: 510px; }
+		.story-photo { position: absolute; inset: 0 12% 0 0; height: 100%; object-fit: cover; }
+		.story-photo-frame { position: absolute; top: 24px; right: 0; width: 38%; height: 73%; border: 1px solid var(--gold); }
+		.story-photo-frame img { width: calc(100% - 13px); height: calc(100% - 13px); margin: 12px 0 0 12px; object-fit: cover; }
+		.story-visual .ornament { right: 0; bottom: -34px; color: var(--gold); }
+		.story-copy .eyebrow { color: #a76e21; }
+		.story-copy .section-heading { margin-top: 20px; }
+		.story-copy p { margin: 22px 0 0; color: var(--muted); font-size: 14px; }
+		.story-copy .btn { margin-top: 29px; }
+		.story-signoff { display: flex; align-items: center; gap: 14px; margin-top: 36px; color: var(--brown); font-family: var(--serif); font-size: 20px; font-style: italic; }
+		.story-signoff::before { width: 39px; height: 1px; background: var(--gold); content: ""; }
+
+		/* Menu */
+		.menu-section { position: relative; padding: 120px 0 125px; color: var(--cream); background: var(--espresso); overflow: hidden; }
+		.menu-section::before { position: absolute; top: -240px; right: -210px; width: 600px; height: 600px; border: 1px solid rgba(214,163,63,.15); border-radius: 50%; box-shadow: 0 0 0 30px rgba(0,0,0,0), 0 0 0 31px rgba(214,163,63,.1), 0 0 0 62px rgba(0,0,0,0), 0 0 0 63px rgba(214,163,63,.07); content: ""; }
+		.menu-top { position: relative; display: flex; align-items: end; justify-content: space-between; gap: 34px; }
+		.menu-section .eyebrow { color: var(--gold-light); }
+		.menu-section .section-heading { max-width: 650px; margin-top: 19px; color: var(--cream); }
+		.menu-section .section-intro { margin: 0 0 7px; color: rgba(248,233,199,.65); }
+		.menu-tools { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; margin-top: 54px; padding-bottom: 19px; border-bottom: 1px solid rgba(248,233,199,.2); }
+		.category-list { display: flex; flex-wrap: wrap; gap: 8px; }
+		.category-btn { padding: 9px 13px; color: rgba(248,233,199,.72); border: 1px solid rgba(248,233,199,.2); background: transparent; cursor: pointer; font-size: 9px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; transition: .2s ease; }
+		.category-btn:hover, .category-btn[aria-pressed="true"] { color: var(--espresso); border-color: var(--gold-light); background: var(--gold-light); }
+		.menu-search { display: flex; width: min(260px, 100%); align-items: center; gap: 10px; padding: 0 0 8px; color: var(--gold-light); border-bottom: 1px solid rgba(248,233,199,.42); }
+		.menu-search input { width: 100%; color: var(--cream); border: 0; outline: 0; background: transparent; font-size: 12px; }
+		.menu-search input::placeholder { color: rgba(248,233,199,.55); }
+		.menu-search:focus-within { border-color: var(--gold-light); }
+		.menu-grid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 50px; margin-top: 10px; }
+		.menu-item { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 23px 0; border-bottom: 1px solid rgba(248,233,199,.15); }
+		.menu-item[hidden] { display: none; }
+		.dish-name { color: var(--cream); font-family: var(--serif); font-size: 20px; }
+		.dish-description { margin: 5px 0 0; color: rgba(248,233,199,.57); font-size: 11px; }
+		.dish-price { flex: 0 0 auto; color: var(--gold-light); font-size: 13px; font-weight: 600; }
+		.menu-empty { grid-column: 1/-1; margin: 0; padding: 42px 24px; color: rgba(248,233,199,.73); border: 1px solid rgba(248,233,199,.17); text-align: center; }
+		.menu-empty strong { display: block; margin-bottom: 6px; color: var(--gold-light); font-family: var(--serif); font-size: 23px; font-weight: 500; }
+		.menu-footnote { margin: 24px 0 0; color: rgba(248,233,199,.5); font-size: 10px; text-align: center; }
+
+		/* Signature and experience */
+		.signature { padding: 122px 0 120px; }
+		.signature-head { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 42px; }
+		.signature-head .eyebrow { color: #a76e21; }
+		.signature-head .section-heading { margin-top: 17px; }
+		.signature-head p { max-width: 350px; margin: 0 0 5px; color: var(--muted); font-size: 13px; }
+		.signature-grid { display: grid; grid-template-columns: 1.16fr .84fr .84fr; gap: 18px; }
+		.signature-card { position: relative; min-height: 405px; overflow: hidden; background: var(--brown); }
+		.signature-card:first-child { min-height: 520px; }
+		.signature-card img { position: absolute; inset: 0; height: 100%; object-fit: cover; transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+		.signature-card:hover img { transform: scale(1.05); }
+		.signature-card::after { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(32,10,2,.82), transparent 63%); content: ""; }
+		.signature-card-copy { position: absolute; z-index: 1; right: 22px; bottom: 23px; left: 22px; color: var(--cream); }
+		.signature-card-copy span { color: var(--gold-light); font-size: 8px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+		.signature-card-copy h3 { margin: 6px 0 0; font-family: var(--serif); font-size: 25px; font-weight: 500; }
+		.signature-card-copy p { margin: 5px 0 0; color: rgba(248,233,199,.72); font-size: 11px; }
+		.experience { position: relative; display: grid; min-height: 550px; grid-template-columns: 1fr 1fr; color: var(--cream); background: var(--brown); }
+		.experience-image { min-height: 550px; background: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80") center/cover no-repeat; }
+		.experience-copy { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 80px clamp(36px, 8vw, 116px); overflow: hidden; }
+		.experience-copy .eyebrow { color: var(--gold-light); }
+		.experience-copy .section-heading { margin-top: 20px; color: var(--cream); font-size: clamp(2.5rem, 4.6vw, 4.35rem); }
+		.experience-copy p { max-width: 460px; color: rgba(248,233,199,.7); font-size: 13px; }
+		.experience-copy .text-link { margin-top: 17px; }
+		.experience-copy .ornament { right: -36px; bottom: -35px; color: var(--gold-light); }
+
+		/* Gallery and reviews */
+		.gallery-section { padding: 122px 0 125px; }
+		.gallery-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 38px; }
+		.gallery-head .eyebrow { color: #a76e21; }
+		.gallery-head .section-heading { margin-top: 17px; }
+		.gallery-grid { display: grid; grid-template-columns: 1.15fr .85fr .85fr; grid-template-rows: 245px 245px; gap: 13px; }
+		.gallery-cell { position: relative; overflow: hidden; background: #ead9ba; }
+		.gallery-cell:first-child { grid-row: span 2; }
+		.gallery-cell img { height: 100%; object-fit: cover; transition: transform .6s ease; }
+		.gallery-cell:hover img { transform: scale(1.055); }
+		.reels-head { margin: 56px 0 22px; }
+		.reels-head h3 { margin: 0; color: var(--espresso); font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 500; }
+		.reels-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 22px; }
+		.reel-card { min-width: 0; padding: 18px; border: 1px solid var(--line); background: #fffdf8; }
+		.reel-card h4 { margin: 0 0 12px; color: var(--brown); font-family: var(--serif); font-size: 19px; font-weight: 500; }
+		.reel-card .instagram-media { width: 100% !important; min-width: 0 !important; max-width: 100% !important; margin: 0 auto !important; }
+		.reviews { padding: 104px 0; background: #f2e7d0; }
+		.reviews-inner { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 80px; }
+		.reviews .eyebrow { color: #a76e21; }
+		.reviews .section-heading { margin-top: 18px; }
+		.reviews-copy p { color: var(--muted); font-size: 13px; }
+		.review-placeholder { position: relative; padding: 40px clamp(28px, 5vw, 66px); border: 1px solid rgba(72,27,8,.18); background: rgba(255,250,240,.55); }
+		.review-placeholder::before { position: absolute; top: 10px; left: 18px; color: var(--gold); content: "“"; font-family: var(--serif); font-size: 78px; line-height: 1; }
+		.review-placeholder p { margin: 23px 0 0; color: var(--muted); font-family: var(--serif); font-size: 23px; line-height: 1.45; }
+		.review-placeholder small { display: block; margin-top: 18px; color: #9c8068; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
+
+		/* Location and reservation */
+		.visit-section { padding: 126px 0; }
+		.visit-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 7vw, 96px); }
+		.visit-copy .eyebrow { color: #a76e21; }
+		.visit-copy .section-heading { margin-top: 19px; }
+		.visit-copy > p { max-width: 390px; color: var(--muted); font-size: 13px; }
+		.visit-detail { display: flex; gap: 15px; margin-top: 28px; color: var(--brown); }
+		.visit-detail svg { flex: 0 0 auto; margin-top: 3px; color: #b47b28; }
+		.visit-detail strong { display: block; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+		.visit-detail span, .visit-detail a { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+		.visit-detail a:hover { color: #a76e21; text-decoration: underline; text-underline-offset: 3px; }
+		.visit-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 29px; }
+		.visit-actions .btn { min-height: 46px; padding-inline: 16px; font-size: 9px; }
+		.map-frame { min-height: 445px; border: 0; background: #e8dcc5; }
+		.map-frame iframe { width: 100%; height: 100%; min-height: 445px; border: 0; filter: saturate(.72) sepia(.12); }
+		.reservation { position: relative; padding: 118px 0 125px; color: var(--cream); background: var(--espresso); overflow: hidden; }
+		.reservation::before { position: absolute; top: -310px; left: -230px; width: 620px; height: 620px; border: 1px solid rgba(214,163,63,.18); border-radius: 50%; box-shadow: 0 0 0 35px rgba(0,0,0,0), 0 0 0 36px rgba(214,163,63,.1), 0 0 0 72px rgba(0,0,0,0), 0 0 0 73px rgba(214,163,63,.07); content: ""; }
+		.reservation-grid { position: relative; display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(48px, 8vw, 110px); }
+		.reservation-copy .eyebrow { color: var(--gold-light); }
+		.reservation-copy .section-heading { margin-top: 20px; color: var(--cream); }
+		.reservation-copy p { color: rgba(248,233,199,.68); font-size: 13px; }
+		.reservation-note { margin-top: 29px; padding-left: 15px; color: rgba(248,233,199,.65); border-left: 1px solid var(--gold); font-size: 11px; }
+		.reservation-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; }
+		.field { display: flex; flex-direction: column; gap: 7px; }
+		.field-full { grid-column: 1/-1; }
+		.field label { color: rgba(248,233,199,.78); font-size: 9px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+		.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 11px 13px; color: var(--cream); border: 1px solid rgba(248,233,199,.28); border-radius: 0; outline: none; background: rgba(255,255,255,.035); font-size: 12px; }
+		.field select option { color: var(--ink); }
+		.field textarea { min-height: 92px; resize: vertical; }
+		.field input::placeholder, .field textarea::placeholder { color: rgba(248,233,199,.42); }
+		.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold-light); }
+		.form-bottom { display: flex; grid-column: 1/-1; align-items: center; gap: 18px; margin-top: 4px; }
+		.form-bottom .btn { flex: 0 0 auto; }
+		.form-status { min-height: 24px; margin: 0; color: var(--gold-light); font-size: 11px; }
+		.form-status.error { color: #ffc4a5; }
+
+		/* Footer */
+		.site-footer { color: rgba(248,233,199,.75); background: #210c03; }
+		.footer-main { display: grid; grid-template-columns: 1.2fr .8fr .8fr; gap: 60px; padding: 72px 0 56px; }
+		.footer-brand p { max-width: 300px; margin: 20px 0 0; color: rgba(248,233,199,.55); font-size: 12px; }
+		.footer-col h2 { margin: 2px 0 18px; color: var(--gold-light); font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+		.footer-col a, .footer-col p { display: block; margin: 9px 0; color: rgba(248,233,199,.65); font-size: 11px; }
+		.footer-col a:hover { color: var(--gold-light); }
+		.social-row { display: flex; gap: 11px; margin-top: 20px; }
+		.social-link { display: inline-grid !important; width: 40px; height: 40px; place-items: center; color: var(--gold-light) !important; border: 1px solid rgba(248,233,199,.23); }
+		.footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 18px 0 22px; color: rgba(248,233,199,.42); border-top: 1px solid rgba(248,233,199,.12); font-size: 9px; letter-spacing: .05em; }
+		.to-top { color: var(--gold-light); }
+		.back-to-top { position: fixed; z-index: 30; right: 24px; bottom: 24px; display: inline-flex; width: 48px; height: 48px; align-items: center; justify-content: center; color: var(--espresso); border: 1px solid rgba(233,188,89,.75); border-radius: 50%; background: var(--gold-light); box-shadow: 0 8px 24px rgba(20,7,2,.25); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity .2s ease, visibility .2s ease, transform .2s ease, background .2s ease; }
+		.back-to-top:hover { background: #f1ca73; }
+		.back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+		.back-to-top:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+		.reveal { opacity: 0; transform: translateY(20px); transition: opacity .65s ease, transform .65s ease; }
+		.reveal.is-visible { opacity: 1; transform: translateY(0); }
+		@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } .reveal { opacity: 1; transform: none; } }
+
+		@media (max-width: 900px) {
+			:root { --nav-height: 76px; }
+			.nav-shell { min-height: 76px; }
+			.menu-toggle { display: inline-flex; position: relative; z-index: 3; }
+			.nav-links { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 27px; padding: 100px 24px 40px; background: rgba(36,13,4,.98); opacity: 0; pointer-events: none; transform: translateY(-8px); transition: opacity .24s ease, transform .24s ease; }
+			.nav-links.is-open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+			.nav-links a:not(.btn) { font-family: var(--serif); font-size: 25px; font-weight: 500; letter-spacing: .03em; text-transform: none; }
+			.nav-reserve { min-height: 48px; margin-top: 5px; font-family: var(--sans) !important; font-size: 10px !important; letter-spacing: .15em !important; text-transform: uppercase !important; }
+			.story-grid { gap: 55px; }
+			.story-visual { min-height: 440px; }
+			.signature-grid { grid-template-columns: 1fr 1fr; }
+			.signature-card:first-child { grid-column: 1/-1; min-height: 440px; }
+			.signature-card { min-height: 360px; }
+			.experience-copy { padding-inline: 50px; }
+			.gallery-grid { grid-template-rows: 210px 210px; }
+			.reels-grid { gap: 16px; }
+			.reviews-inner { gap: 45px; }
+			.footer-main { gap: 34px; }
+		}
+		@media (max-width: 640px) {
+			.wrap { width: min(100% - 38px, var(--wrap)); }
+			.hero { min-height: 760px; min-height: calc(100svh - 76px); }
+			.hero-image { object-position: 58% center; }
+			.hero::after { background: linear-gradient(90deg, rgba(28,10,3,.88), rgba(35,12,4,.42)), linear-gradient(0deg, rgba(30,10,3,.65), transparent 52%); }
+			.hero h1 { max-width: 540px; font-size: clamp(3.45rem, 17vw, 5.2rem); }
+			.hero-copy { max-width: 370px; font-size: 13px; }
+			.hero-note { margin-top: 43px; font-size: 8px; }
+			.hero-mark { right: 20px; bottom: 34px; width: 98px; height: 98px; }
+			.hero-mark::before { inset: 5px; }
+			.hero-mark span { max-width: 68px; font-size: 11px; }
+			.hero-mark small { margin-top: 4px; font-size: 5px; }
+			.story, .signature, .gallery-section, .visit-section { padding: 82px 0; }
+			.story-grid { grid-template-columns: 1fr; gap: 48px; }
+			.story-visual { min-height: 390px; margin-right: 20px; }
+			.story-photo { right: 10%; }
+			.story-photo-frame { width: 36%; height: 68%; }
+			.story-copy .section-heading, .section-heading { font-size: clamp(2.55rem, 12vw, 3.8rem); }
+			.story-copy p { margin-top: 17px; }
+			.menu-section, .reservation { padding: 84px 0 88px; }
+			.menu-top { display: block; }
+			.menu-section .section-intro { margin-top: 17px; }
+			.menu-tools { align-items: stretch; margin-top: 34px; }
+			.category-list { gap: 6px; }
+			.category-btn { padding: 8px 10px; font-size: 8px; }
+			.menu-search { width: 100%; margin-top: 8px; }
+			.menu-grid { grid-template-columns: 1fr; }
+			.menu-item { padding: 18px 0; }
+			.dish-name { font-size: 18px; }
+			.signature-head, .gallery-head { display: block; }
+			.signature-head p { margin-top: 17px; }
+			.signature-grid { grid-template-columns: 1fr; gap: 13px; }
+			.signature-card:first-child, .signature-card { grid-column: auto; min-height: 400px; }
+			.signature-card:first-child { min-height: 440px; }
+			.experience { grid-template-columns: 1fr; }
+			.experience-image { min-height: 370px; }
+			.experience-copy { min-height: 420px; padding: 62px 26px; }
+			.gallery-head .text-link { margin-top: 18px; }
+			.gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 280px 170px 170px; gap: 9px; }
+			.gallery-cell:first-child { grid-column: 1/-1; grid-row: auto; }
+			.reels-head { margin-top: 40px; }
+			.reels-grid { grid-template-columns: 1fr; gap: 14px; }
+			.reel-card { padding: 12px; }
+			.reviews { padding: 78px 0; }
+			.reviews-inner { grid-template-columns: 1fr; gap: 30px; }
+			.review-placeholder { padding: 34px 25px; }
+			.review-placeholder p { font-size: 20px; }
+			.visit-grid { grid-template-columns: 1fr; gap: 34px; }
+			.map-frame, .map-frame iframe { min-height: 340px; }
+			.reservation-grid { grid-template-columns: 1fr; gap: 34px; }
+			.reservation-form { gap: 14px 11px; }
+			.field input, .field select { min-height: 46px; }
+			.form-bottom { display: block; }
+			.form-bottom .btn { width: 100%; }
+			.form-status { margin-top: 10px; }
+			.footer-main { grid-template-columns: 1fr 1fr; gap: 34px 22px; padding: 55px 0 38px; }
+			.footer-brand { grid-column: 1/-1; }
+			.footer-bottom { flex-direction: column; gap: 8px; }
+		}
+	</style>
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap nav-shell">
+			<img class="site-logo" src="D:\riwaaz\filnal website\12 copy.png" alt="RIWAAZ restaurant logo" width="70" height="70">
+			<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+				<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="1.5"/></svg>
+			</button>
+			<nav aria-label="Main navigation">
+				<ul class="nav-links" id="primary-navigation">
+					<li><a href="#story">Our Story</a></li>
+					<li><a href="#menu">Menu</a></li>
+					<li><a href="#experience">Experience</a></li>
+					<li><a href="#gallery">Gallery</a></li>
+					<li><a href="#visit">Find Us</a></li>
+					<li><a class="btn btn-gold nav-reserve" href="#reserve">Reserve a Table</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero" id="home" aria-labelledby="hero-title">
+			<img class="hero-image" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=2000&q=85" alt="A beautifully arranged Indian meal served in traditional bowls" fetchpriority="high">
+			<div class="wrap hero-content">
+				<span class="eyebrow">A taste of tradition · Patia, Bhubaneswar</span>
+				<h1 id="hero-title">Tradition,<br><em>served with soul.</em></h1>
+				<p class="hero-copy">An invitation to slow down, gather close and experience the warmth of Indian hospitality in the heart of Patia.</p>
+				<div class="hero-actions">
+					<a class="btn btn-gold" href="#menu">Explore our menu <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+					<a class="btn btn-outline" href="#reserve">Plan your visit</a>
+				</div>
+				<div class="hero-note">A dining destination in Bhubaneswar, Odisha</div>
+			</div>
+			<div class="hero-mark" aria-hidden="true"><span>Gather<br>beautifully<small>RIWAAZ · Patia</small></span></div>
+		</section>
+
+		<section class="story" id="story" aria-labelledby="story-title">
+			<div class="wrap story-grid">
+				<div class="story-visual reveal">
+					<img class="story-photo" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80" alt="Warm, intimate restaurant dining room prepared for guests" loading="lazy">
+					<div class="story-photo-frame"><img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=600&q=78" alt="A chef's hands carefully preparing a meal" loading="lazy"></div>
+					<div class="ornament" aria-hidden="true"><span></span></div>
+				</div>
+				<div class="story-copy reveal">
+					<span class="eyebrow">The spirit of Riwaaz</span>
+					<h2 class="section-heading" id="story-title">Rooted in <em>ritual.</em><br>Made for today.</h2>
+					<p>Riwaaz is a celebration of the familiar rituals that make a meal memorable: a table set with care, food shared generously and time spent together. In Patia, Bhubaneswar, we welcome you to an Indian dining experience shaped by warmth, craft and a deep respect for tradition.</p>
+					<p>Come as you are. Bring your people. There is always room at the table.</p>
+					<a class="btn btn-dark" href="#experience">Discover the experience <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+					<div class="story-signoff">Made for sharing</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="menu-section" id="menu" aria-labelledby="menu-title">
+			<div class="wrap">
+				<div class="menu-top reveal">
+					<div><span class="eyebrow">From our kitchen</span><h2 class="section-heading" id="menu-title">A menu with <em>meaning.</em></h2></div>
+					<p class="section-intro">Explore our soups, Chinese favourites, combo platters and Indian dishes, prepared for sharing at RIWAAZ.</p>
+				</div>
+				<div class="menu-tools reveal">
+					<div class="category-list" role="group" aria-label="Filter dishes by category" id="category-filters">
+						<button class="category-btn" type="button" data-category="all" aria-pressed="true">All</button>
+						<button class="category-btn" type="button" data-category="soups" aria-pressed="false">Soups</button>
+						<button class="category-btn" type="button" data-category="chinese-starters" aria-pressed="false">Chinese Starters</button>
+						<button class="category-btn" type="button" data-category="chinese-noodles" aria-pressed="false">Chinese &amp; Noodles</button>
+						<button class="category-btn" type="button" data-category="combo-platters" aria-pressed="false">Combo Platters</button>
+						<button class="category-btn" type="button" data-category="indian" aria-pressed="false">Indian</button>
+						<button class="category-btn" type="button" data-category="indian-starters" aria-pressed="false">Indian Starters</button>
+					</div>
+					<label class="menu-search">
+						<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.5"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.5"/></svg>
+						<input id="dish-search" type="search" placeholder="Search dishes" aria-label="Search menu dishes" autocomplete="off">
+					</label>
+				</div>
+				<div class="menu-grid" id="menu-grid" aria-live="polite">
+					<p class="menu-empty" id="menu-empty"><strong>Our menu is being prepared.</strong>Menu details have not been supplied yet. Check back soon to explore dishes and exact prices.</p>
+				</div>
+				<p class="menu-footnote">Prices shown in Indian rupees (₹).</p>
+			</div>
+		</section>
+
+		<section class="signature" aria-labelledby="signature-title">
+			<div class="wrap">
+				<div class="signature-head reveal">
+					<div><span class="eyebrow">A feast for the senses</span><h2 class="section-heading" id="signature-title">An invitation to <em>indulge.</em></h2></div>
+					<p>Beautifully captured moments from the world of Indian dining. Ask our team about the dishes currently being served.</p>
+				</div>
+				<div class="signature-grid">
+					<article class="signature-card reveal">
+						<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1100&q=80" alt="A richly coloured Indian meal presented for sharing" loading="lazy">
+						<div class="signature-card-copy"><span>Crafted with care</span><h3>Made to be remembered</h3><p>Discover the kitchen's current offerings in person.</p></div>
+					</article>
+					<article class="signature-card reveal">
+						<img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=78" alt="A vibrant assortment of Indian food on a dining table" loading="lazy">
+						<div class="signature-card-copy"><span>Gather around</span><h3>Share the moment</h3><p>Good food is even better together.</p></div>
+					</article>
+					<article class="signature-card reveal">
+						<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=78" alt="An inviting spread of Indian cuisine" loading="lazy">
+						<div class="signature-card-copy"><span>Indian hospitality</span><h3>Served with warmth</h3><p>A welcoming table in Patia, Bhubaneswar.</p></div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="experience" id="experience" aria-labelledby="experience-title">
+			<div class="experience-image" role="img" aria-label="An atmospheric restaurant interior with intimate dining tables"></div>
+			<div class="experience-copy">
+				<div class="ornament" aria-hidden="true"><span></span></div>
+				<span class="eyebrow">More than a meal</span>
+				<h2 class="section-heading" id="experience-title">Come for the food.<br><em>Stay for the feeling.</em></h2>
+				<p>Every detail at RIWAAZ is an invitation to settle in: thoughtful hospitality, a warm setting and the pleasure of sharing a table. Your next memorable evening in Patia starts here.</p>
+				<a class="text-link" href="#reserve">Make it an occasion <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+			</div>
+		</section>
+
+		<section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+			<div class="wrap">
+				<div class="gallery-head reveal">
+					<div><span class="eyebrow">A little glimpse</span><h2 class="section-heading" id="gallery-title">The art of <em>gathering.</em></h2></div>
+					<a class="text-link" href="https://www.instagram.com/hello_riwaaz/" target="_blank" rel="noopener noreferrer" aria-label="Visit RIWAAZ on Instagram">Find us on Instagram <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+				</div>
+				<div class="gallery-grid">
+					<div class="gallery-cell reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="An elegant restaurant interior ready for dinner service" loading="lazy"></div>
+					<div class="gallery-cell reveal"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=78" alt="A beautifully plated meal in a softly lit restaurant" loading="lazy"></div>
+					<div class="gallery-cell reveal"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=78" alt="A welcoming restaurant dining space" loading="lazy"></div>
+					<div class="gallery-cell reveal"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=78" alt="Freshly prepared ingredients and colourful food" loading="lazy"></div>
+					<div class="gallery-cell reveal"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=78" alt="A relaxed restaurant interior with warm lighting" loading="lazy"></div>
+				</div>
+				<div class="reels-head reveal"><span class="eyebrow">Watch our moments</span><h3>RIWAAZ, in motion.</h3></div>
+				<div class="reels-grid">
+					<article class="reel-card reveal">
+						<h4>Opening Ceremony</h4>
+						<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg9A6H4z6W9/" data-instgrm-version="14" style="background:#fff; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,.5),0 1px 10px 0 rgba(0,0,0,.15); margin:1px; max-width:540px; min-width:326px; padding:0; width:calc(100% - 2px);">
+							<div style="padding:16px;"><a href="https://www.instagram.com/p/Dg9A6H4z6W9/" target="_blank" rel="noopener noreferrer" style="color:#a76e21; text-decoration:none;">View this opening ceremony reel on Instagram</a></div>
+						</blockquote>
+					</article>
+					<article class="reel-card reveal">
+						<h4>Guest Review</h4>
+						<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg2NXZFypms/" data-instgrm-version="14" style="background:#fff; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,.5),0 1px 10px 0 rgba(0,0,0,.15); margin:1px; max-width:540px; min-width:326px; padding:0; width:calc(100% - 2px);">
+							<div style="padding:16px;"><a href="https://www.instagram.com/p/Dg2NXZFypms/" target="_blank" rel="noopener noreferrer" style="color:#a76e21; text-decoration:none;">View this guest review reel on Instagram</a></div>
+						</blockquote>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="reviews" aria-labelledby="reviews-title">
+			<div class="wrap reviews-inner">
+				<div class="reviews-copy reveal">
+					<span class="eyebrow">The guestbook</span>
+					<h2 class="section-heading" id="reviews-title">Your story belongs <em>here.</em></h2>
+					<p>We look forward to welcoming our first guests and sharing their experiences here—with their permission.</p>
+				</div>
+				<div class="review-placeholder reveal" aria-label="Guest reviews coming soon">
+					<p>Guest notes will be shared here as they arrive. We won't publish a review without the guest's consent.</p>
+					<small>Guest reviews · Coming soon</small>
+				</div>
+			</div>
+		</section>
+
+		<section class="visit-section" id="visit" aria-labelledby="visit-title">
+			<div class="wrap visit-grid">
+				<div class="visit-copy reveal">
+					<span class="eyebrow">Find your way</span>
+					<h2 class="section-heading" id="visit-title">Meet us in <em>Patia.</em></h2>
+					<p>RIWAAZ welcomes you to Galaxiya Garden, Infocity, Patia, Bhubaneswar, Odisha. Use the map to explore the neighbourhood and plan your route.</p>
+					<div class="visit-detail">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+						<div><strong>Location</strong><span>Galaxiya Garden, Infocity, Patia, Bhubaneswar, Odisha, India</span></div>
+					</div>
+					<div class="visit-detail">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 8.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1Z" stroke="currentColor" stroke-width="1.5"/></svg>
+						<div><strong>Call us</strong><a href="tel:+919777976493">+91 97779 76493</a></div>
+					</div>
+					<div class="visit-detail">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5"/></svg>
+						<div><strong>Opening hours</strong><span>Daily, 12:00 PM – 11:00 PM</span></div>
+					</div>
+					<div class="visit-actions">
+						<a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hello_Riwaaz%2C%2020.3437685%2C%2085.8115003" target="_blank" rel="noopener noreferrer">Get directions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-1-5L10 14M19 13v6H5V5h6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+					</div>
+				</div>
+				<div class="map-frame reveal">
+					<iframe title="Map showing Hello Riwaaz in Patia, Bhubaneswar" src="https://maps.google.com/maps?q=Hello_Riwaaz%4020.3437685%2C85.8115003&t=&z=17&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+				</div>
+			</div>
+		</section>
+
+		<section class="reservation" id="reserve" aria-labelledby="reserve-title">
+			<div class="wrap reservation-grid">
+				<div class="reservation-copy reveal">
+					<span class="eyebrow">Save your seat</span>
+					<h2 class="section-heading" id="reserve-title">A table is waiting <em>for you.</em></h2>
+					<p>Share a few details and we'll help you plan your visit. Send your reservation request directly to RIWAAZ on WhatsApp.</p>
+					<div class="reservation-note">For parties or special occasions, please include a note and the team can follow up.</div>
+				</div>
+				<form class="reservation-form reveal" id="reservation-form" novalidate>
+					<div class="field"><label for="guest-name">Your name</label><input id="guest-name" name="name" type="text" autocomplete="name" placeholder="Name" required minlength="2"></div>
+					<div class="field"><label for="guest-phone">Your phone</label><input id="guest-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number" required pattern="[+0-9() .-]{7,20}"></div>
+					<div class="field"><label for="visit-date">Preferred date</label><input id="visit-date" name="date" type="date" required></div>
+					<div class="field"><label for="visit-time">Preferred time</label><input id="visit-time" name="time" type="time" required></div>
+					<div class="field"><label for="guest-count">Guests</label><select id="guest-count" name="guests" required><option value="" selected disabled>Select guests</option><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="7+">7 or more</option></select></div>
+					<div class="field"><label for="occasion">Occasion <span aria-hidden="true">(optional)</span></label><input id="occasion" name="occasion" type="text" placeholder="A little note"></div>
+					<div class="field field-full"><label for="guest-notes">Anything else?</label><textarea id="guest-notes" name="notes" placeholder="Dietary needs or special requests"></textarea></div>
+					<div class="form-bottom"><button class="btn btn-gold" type="submit">Request a reservation <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></div>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap footer-main">
+			<div class="footer-brand">
+				<a class="brand" href="#home" aria-label="RIWAAZ home">
+					<svg class="brand-logo" viewBox="0 0 220 92" role="img" aria-label="RIWAAZ — Where Tradition Meets Taste">
+						<path class="logo-stroke" stroke-width="3" d="M24 70V45c0-17 13-27 28-27 8-11 20-16 37-16s29 5 37 16c15 0 28 10 28 27v25"/>
+						<path class="logo-stroke" stroke-width="1.5" d="M33 70V46c0-12 9-20 21-20 9-12 20-17 35-17s26 5 35 17c12 0 21 8 21 20v24" opacity=".65"/>
+						<path class="logo-gold" d="M84 35a10 10 0 0 1 10-10 10 10 0 0 1 10 10l-2 2H86zM77 38h34c-2 9-8 14-17 14s-15-5-17-14zm-5 16h44l-5 4H77z"/>
+						<path class="logo-stroke" stroke-width="1.2" d="M93 22c-4-5 5-7 1-13m8 13c-4-5 5-7 1-13"/>
+						<text x="110" y="78" text-anchor="middle" class="logo-gold" font-family="Georgia,serif" font-size="29" font-weight="bold" letter-spacing="3">RIWAAZ</text>
+						<text x="110" y="89" text-anchor="middle" class="logo-gold" font-family="Arial,sans-serif" font-size="5.2" font-weight="bold" letter-spacing="1.6">WHERE TRADITION MEETS TASTE</text>
+					</svg>
+				</a>
+				<p>A warm Indian dining experience in Patia, Bhubaneswar. Rooted in tradition, made for gathering.</p>
+				<div class="social-row">
+					<a class="social-link" href="https://www.instagram.com/hello_riwaaz/" target="_blank" rel="noopener noreferrer" aria-label="RIWAAZ on Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg></a>
+					<a class="social-link" href="https://wa.me/919777976493" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp RIWAAZ at +91 97779 76493"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.3L3 20l1.2-4.9a8.4 8.4 0 1 1 16.3-3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.2 7.8c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.6 1 1.4 1.8 2.4 2.4.3.2.5.2.7 0l.8-.9c.2-.2.4-.2.6-.1l1.7.8c.3.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.4.4-1.1.7-1.8.6-1-.1-2.4-.7-3.8-1.9-1.4-1.2-2.4-2.8-2.7-3.8-.3-1 0-1.9.5-2.8Z" fill="currentColor"/></svg></a>
+				</div>
+			</div>
+			<div class="footer-col"><h2>Explore</h2><a href="#story">Our story</a><a href="#menu">The menu</a><a href="#experience">The experience</a><a href="#gallery">Gallery</a></div>
+			<div class="footer-col"><h2>Visit RIWAAZ</h2><p>Galaxiya Garden, Infocity<br>Patia, Bhubaneswar, Odisha</p><a href="tel:+919777976493">+91 97779 76493</a><a href="https://wa.me/919777976493" target="_blank" rel="noopener noreferrer">WhatsApp us</a><a href="#reserve">Reservation enquiry</a><a href="https://www.google.com/maps/place/Hello_Riwaaz/@20.3436922,85.8089166,17z/data=!4m14!1m7!3m6!1s0x3a19090437f91d17:0xeeee1915251d86a6!2sHello_Riwaaz!8m2!3d20.3437685!4d85.8115003!16s%2Fg%2F11_1pckr71!3m5!1s0x3a19090437f91d17:0xeeee1915251d86a6!8m2!3d20.3437685!4d85.8115003!16s%2Fg%2F11_1pckr71?entry=ttu" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></div>
+		</div>
+		<div class="wrap footer-bottom"><span>© <span id="current-year">2026</span> RIWAAZ. All rights reserved.</span><a class="to-top" href="#home">Back to top ↑</a></div>
+	</footer>
+	<button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+		<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+	</button>
+
+	<script>
+		(() => {
+			const menuItems = [
+				{ name: "Veg Hot & Sour Soup", price: "₹40", category: "soups" },
+				{ name: "Lemon Coriander Soup", price: "₹40", category: "soups" },
+				{ name: "Non-Veg Lemon Coriander Soup", price: "₹50", category: "soups" },
+				{ name: "Non-Veg Hot & Sour Soup", price: "₹50", category: "soups" },
+				{ name: "Sweet Corn Soup", price: "₹40", category: "soups" },
+				{ name: "Chicken Sweet Corn Soup", price: "₹50", category: "soups" },
+				{ name: "Cream of Mushroom Soup", price: "₹60", category: "soups" },
+				{ name: "Cream of Chicken Soup", price: "₹70", category: "soups" },
+				{ name: "Chef’s Special Soup", price: "₹79", category: "soups" },
+
+				{ name: "Hot & Crispy Chicken (4 pcs)", price: "₹179", category: "chinese-starters" },
+				{ name: "Salty Crispy Chicken (4 pcs)", price: "₹159", category: "chinese-starters" },
+				{ name: "Chicken Drums (4 pcs)", price: "₹159", category: "chinese-starters" },
+				{ name: "Roasted Chicken Chilli (5 pcs)", price: "₹159", category: "chinese-starters" },
+				{ name: "Garlic Chicken Fry (6 pcs)", price: "₹149", category: "chinese-starters" },
+				{ name: "Honey Sesame Chicken (6 pcs)", price: "₹179", category: "chinese-starters" },
+				{ name: "Chicken Lollipop, Singapore Style (6 pcs)", price: "₹189", category: "chinese-starters" },
+				{ name: "Apollo Fish (6 pcs)", price: "₹189", category: "chinese-starters" },
+				{ name: "Fish Fingers with Sweet & Sour Sauce (6 pcs)", price: "₹179", category: "chinese-starters" },
+				{ name: "Golden Fried Prawn (6 pcs)", price: "₹189", category: "chinese-starters" },
+				{ name: "Loose Prawn", price: "₹179", category: "chinese-starters" },
+				{ name: "Veg Chop Special Starter", price: "₹179", category: "chinese-starters" },
+				{ name: "Non-Veg Chop Special Starter", price: "₹220", category: "chinese-starters" },
+
+				{ name: "Chinese Bhel Veg", price: "₹99", category: "chinese-noodles" },
+				{ name: "Chinese Bhel Non-Veg", price: "₹120", category: "chinese-noodles" },
+				{ name: "Veg Chilli Garlic Noodles", price: "₹120", category: "chinese-noodles" },
+				{ name: "Non-Veg Chilli Garlic Noodles", price: "₹140", category: "chinese-noodles" },
+				{ name: "Lemon Chilli Noodles", price: "₹179", category: "chinese-noodles" },
+				{ name: "Manchow Noodles Veg", price: "₹149", category: "chinese-noodles" },
+				{ name: "Manchow Noodles Non-Veg", price: "₹179", category: "chinese-noodles" },
+				{ name: "Veg Chilli Special Noodles", price: "₹199", category: "chinese-noodles" },
+				{ name: "Non-Veg Chilli Special Noodles", price: "₹220", category: "chinese-noodles" },
+
+				{ name: "Noodles + Chilli Chicken", price: "₹135", category: "combo-platters" },
+				{ name: "Noodles + Chilli Paneer", price: "₹140", category: "combo-platters" },
+				{ name: "Noodles + Chicken 65", price: "₹155", category: "combo-platters" },
+				{ name: "Noodles + Paneer 65", price: "₹155", category: "combo-platters" },
+				{ name: "Noodles + Chilli Mushroom", price: "₹149", category: "combo-platters" },
+				{ name: "Noodles + Chicken Kasa", price: "₹189", category: "combo-platters" },
+				{ name: "Lachha Paratha + Chicken Kasa", price: "₹139", category: "combo-platters" },
+				{ name: "Lachha Paratha + Chilli Chicken", price: "₹149", category: "combo-platters" },
+				{ name: "Lachha Paratha + Mutton Kasa", price: "₹239", category: "combo-platters" },
+				{ name: "Lachha Paratha + Paneer Curry", price: "₹149", category: "combo-platters" },
+
+				{ name: "Baghara Rice with Chicken Kasha", price: "₹179", category: "indian" },
+				{ name: "Baghara Rice with Mutton Kasha", price: "₹249", category: "indian" },
+				{ name: "Baghara Rice with Panner", price: "₹159", category: "indian" },
+				{ name: "Baghara Rice with Mushroom", price: "₹189", category: "indian" },
+
+				{ name: "Butter Garlic Prawns", price: "₹289", category: "indian-starters" },
+				{ name: "Prawns Dry", price: "₹269", category: "indian-starters" },
+				{ name: "Chili Fish", price: "₹239", category: "indian-starters" },
+				{ name: "Apollo Fish", price: "₹249", category: "indian-starters" }
+			];
+			const whatsappNumber = "919777976493";
+			const nav = document.getElementById("primary-navigation");
+			const menuToggle = document.querySelector(".menu-toggle");
+			const searchInput = document.getElementById("dish-search");
+			const categoryButtons = [...document.querySelectorAll(".category-btn")];
+			const menuGrid = document.getElementById("menu-grid");
+			const form = document.getElementById("reservation-form");
+			const formStatus = document.getElementById("form-status");
+			const backToTop = document.getElementById("back-to-top");
+			let activeCategory = "all";
+
+			function closeNavigation() {
+				nav.classList.remove("is-open");
+				document.body.classList.remove("menu-open");
+				menuToggle.setAttribute("aria-expanded", "false");
+				menuToggle.setAttribute("aria-label", "Open navigation");
+			}
+			menuToggle.addEventListener("click", () => {
+				const open = menuToggle.getAttribute("aria-expanded") !== "true";
+				nav.classList.toggle("is-open", open);
+				document.body.classList.toggle("menu-open", open);
+				menuToggle.setAttribute("aria-expanded", String(open));
+				menuToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+			});
+			nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeNavigation));
+			document.addEventListener("keydown", event => { if (event.key === "Escape") closeNavigation(); });
+
+			function renderMenu() {
+				const term = searchInput.value.trim().toLocaleLowerCase();
+				const filtered = menuItems.filter(item => {
+					const matchesCategory = activeCategory === "all" || item.category === activeCategory;
+					const matchesTerm = `${item.name} ${item.description || ""}`.toLocaleLowerCase().includes(term);
+					return matchesCategory && matchesTerm;
+				});
+				menuGrid.querySelectorAll(".menu-item").forEach(item => item.remove());
+				const empty = document.getElementById("menu-empty");
+				empty.hidden = filtered.length > 0;
+				if (!filtered.length) {
+					empty.innerHTML = "<strong>No dishes found.</strong>Try another search or choose a different category.";
+					return;
+				}
+				filtered.forEach(item => {
+					const article = document.createElement("article");
+					article.className = "menu-item";
+					article.innerHTML = `<div><div class="dish-name">${escapeHtml(item.name)}</div>${item.description ? `<p class="dish-description">${escapeHtml(item.description)}</p>` : ""}</div><span class="dish-price">${escapeHtml(item.price)}</span>`;
+					menuGrid.insertBefore(article, empty);
+				});
+			}
+			function escapeHtml(value) {
+				return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
+			}
+			categoryButtons.forEach(button => button.addEventListener("click", () => {
+				activeCategory = button.dataset.category;
+				categoryButtons.forEach(option => option.setAttribute("aria-pressed", String(option === button)));
+				renderMenu();
+			}));
+			searchInput.addEventListener("input", renderMenu);
+			renderMenu();
+
+			const dateInput = document.getElementById("visit-date");
+			const today = new Date();
+			const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+			dateInput.min = localToday;
+			form.addEventListener("submit", event => {
+				event.preventDefault();
+				formStatus.classList.remove("error");
+				if (!form.reportValidity()) return;
+				const data = new FormData(form);
+				const message = [
+					"Hello RIWAAZ, I'd like to request a table.",
+					`Name: ${data.get("name")}`,
+					`Phone: ${data.get("phone")}`,
+					`Date: ${data.get("date")}`,
+					`Time: ${data.get("time")}`,
+					`Guests: ${data.get("guests")}`,
+					data.get("occasion") ? `Occasion: ${data.get("occasion")}` : "",
+					data.get("notes") ? `Notes: ${data.get("notes")}` : ""
+				].filter(Boolean).join("\n");
+				window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+				formStatus.textContent = "Your reservation request is ready in WhatsApp. The restaurant will confirm availability.";
+			});
+
+			document.getElementById("current-year").textContent = String(new Date().getFullYear());
+			const updateBackToTop = () => backToTop.classList.toggle("is-visible", window.scrollY > 420);
+			window.addEventListener("scroll", updateBackToTop, { passive: true });
+			updateBackToTop();
+			backToTop.addEventListener("click", () => {
+				window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+			});
+			const revealItems = document.querySelectorAll(".reveal");
+			if ("IntersectionObserver" in window) {
+				const observer = new IntersectionObserver(entries => {
+					entries.forEach(entry => {
+						if (entry.isIntersecting) {
+							entry.target.classList.add("is-visible");
+							observer.unobserve(entry.target);
+						}
+					});
+				}, { threshold: 0.12 });
+				revealItems.forEach(item => observer.observe(item));
+			} else {
+				revealItems.forEach(item => item.classList.add("is-visible"));
+			}
+		})();
+	</script>
+	<script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
