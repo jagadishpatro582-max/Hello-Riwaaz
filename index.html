@@ -256,9 +256,10 @@
 
 		@media (max-width: 900px) {
 			:root { --nav-height: 76px; }
-			.nav-shell { min-height: 76px; }
-			.menu-toggle { display: inline-flex; position: relative; z-index: 3; }
-			.nav-links { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 27px; padding: 100px 24px 40px; background: rgba(36,13,4,.98); opacity: 0; pointer-events: none; transform: translateY(-8px); transition: opacity .24s ease, transform .24s ease; }
+			.site-header { -webkit-backdrop-filter: none; backdrop-filter: none; }
+			.nav-shell { min-height: 76px; gap: 0; }
+			.menu-toggle { display: inline-flex; position: relative; z-index: 3; margin-left: auto; }
+			.nav-links { position: fixed; z-index: 2; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 27px; padding: 100px 24px 40px; background: rgba(36,13,4,.98); opacity: 0; pointer-events: none; transform: translateY(-8px); transition: opacity .24s ease, transform .24s ease; }
 			.nav-links.is-open { opacity: 1; pointer-events: auto; transform: translateY(0); }
 			.nav-links a:not(.btn) { font-family: var(--serif); font-size: 25px; font-weight: 500; letter-spacing: .03em; text-transform: none; }
 			.nav-reserve { min-height: 48px; margin-top: 5px; font-family: var(--sans) !important; font-size: 10px !important; letter-spacing: .15em !important; text-transform: uppercase !important; }
